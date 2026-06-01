@@ -1,0 +1,19 @@
+{
+  "name": "wines",
+  "private": true,
+  "scripts": {
+    "populate-prices": "tsx populateContractorPrices.ts",
+    "populate-prices:dry-run": "tsx populateContractorPrices.ts --dry-run",
+    "populate-prices:execute": "tsx populateContractorPrices.ts --execute"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "commander": "^13.1.0",
+    "csv-parse": "^6.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
